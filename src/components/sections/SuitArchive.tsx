@@ -83,7 +83,7 @@ function SuitCard({
       transition={{ delay: index * 0.08, duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
       className={`group w-full text-left card-surface p-5 transition-all duration-300 cursor-pointer ${
         isActive
-          ? "border-accent/50 shadow-[0_0_40px_-12px_rgba(201,152,31,0.3)]"
+          ? "border-accent/30"
           : "hover:border-white/14"
       }`}
     >
@@ -104,7 +104,7 @@ function SuitCard({
           </span>
         </div>
         <div className="flex flex-col items-end gap-2 shrink-0">
-          <div className={`h-1.5 w-1.5 rounded-full ${suit.statusColor} shadow-[0_0_8px_currentColor]`} />
+          <div className={`h-1.5 w-1.5 rounded-full ${suit.statusColor}`} />
           <span className="font-mono text-[8px] uppercase tracking-[0.22em] text-zinc-600">
             {suit.status}
           </span>

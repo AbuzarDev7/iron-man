@@ -265,7 +265,7 @@ export function CinematicReveal() {
           </span>
           <span
             aria-hidden
-            className="inline-block h-1.5 w-1.5 rounded-full bg-accent shadow-[0_0_10px_rgba(212,162,47,0.85)]"
+            className="inline-block h-1 w-1 rounded-full bg-accent/60"
           />
         </div>
 

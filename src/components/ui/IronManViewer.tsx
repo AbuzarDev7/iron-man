@@ -93,24 +93,16 @@ function IronManModel({
 function Loader() {
   return (
     <div className="absolute inset-0 flex flex-col items-center justify-center gap-4 bg-transparent">
-      <div className="relative h-16 w-16">
+      <div className="relative h-12 w-12">
         <div
-          className="absolute inset-0 rounded-full border border-accent/30 animate-spin"
-          style={{ borderTopColor: "var(--accent)", animationDuration: "1s" }}
-        />
-        <div
-          className="absolute inset-2 rounded-full border border-accent/20 animate-spin"
-          style={{
-            borderBottomColor: "var(--accent)",
-            animationDuration: "1.5s",
-            animationDirection: "reverse",
-          }}
+          className="absolute inset-0 rounded-full border border-accent/20 animate-spin"
+          style={{ borderTopColor: "var(--accent)", animationDuration: "1.2s" }}
         />
         <div className="absolute inset-0 flex items-center justify-center">
-          <div className="h-2 w-2 rounded-full bg-accent shadow-[0_0_12px_rgba(201,152,31,0.9)]" />
+          <div className="h-1.5 w-1.5 rounded-full bg-accent/70" />
         </div>
       </div>
-      <p className="font-mono text-[10px] uppercase tracking-[0.3em] text-zinc-500 animate-pulse">
+      <p className="font-mono text-[10px] uppercase tracking-[0.3em] text-zinc-600">
         Loading suit…
       </p>
     </div>
@@ -146,8 +138,8 @@ export function IronManViewer() {
 
         {/* top status */}
         <div className="absolute left-1/2 top-4 -translate-x-1/2 flex items-center gap-2">
-          <span className="inline-block h-1.5 w-1.5 rounded-full bg-accent shadow-[0_0_8px_rgba(201,152,31,0.9)]" />
-          <span className="font-mono text-[9px] uppercase tracking-[0.3em] text-accent">
+          <span className="inline-block h-1 w-1 rounded-full bg-accent/60" />
+          <span className="font-mono text-[9px] uppercase tracking-[0.3em] text-zinc-500">
             Mark LXXXV // Online
           </span>
         </div>
@@ -168,7 +160,7 @@ export function IronManViewer() {
           className="absolute inset-x-0 top-0 h-full"
           style={{
             background:
-              "repeating-linear-gradient(0deg, transparent, transparent 3px, rgba(201,152,31,0.012) 3px, rgba(201,152,31,0.012) 4px)",
+              "repeating-linear-gradient(0deg, transparent, transparent 3px, rgba(201,152,31,0.006) 3px, rgba(201,152,31,0.006) 4px)",
           }}
         />
       </div>

@@ -35,9 +35,8 @@ export function Navbar() {
           id="nav-brand"
           className="group flex items-center gap-3 font-mono text-[11px] font-semibold uppercase tracking-[0.3em] text-foreground transition-opacity hover:opacity-80"
         >
-          <span className="relative flex h-2 w-2 shrink-0">
-            <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-accent opacity-50" />
-            <span className="relative inline-flex h-2 w-2 rounded-full bg-accent shadow-[0_0_14px_rgba(201,152,31,0.9)]" />
+          <span className="relative flex h-1.5 w-1.5 shrink-0">
+            <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-accent" />
           </span>
           <span className="hidden sm:block">Stark</span>
           <span className="text-white/30">/</span>
